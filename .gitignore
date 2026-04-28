@@ -1,0 +1,9 @@
+report/Selmani_Grief_Presentation.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.idea/

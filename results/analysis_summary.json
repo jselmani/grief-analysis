@@ -1,0 +1,66 @@
+{
+  "dataset": {
+    "total_posts": 3015,
+    "date_range": "2026-03-21 to 2026-04-24",
+    "avg_word_count": 267.7,
+    "median_word_count": 193,
+    "unique_authors": 2587
+  },
+  "sentiment": {
+    "mean_compound": -0.1641,
+    "pct_negative": 59.1,
+    "pct_neutral": 1.0,
+    "pct_positive": 39.9,
+    "most_negative_category": "Delayed Grief",
+    "most_positive_category": "Friend Loss"
+  },
+  "emotions": {
+    "dominant_emotion_overall": "sadness",
+    "emotion_means": {
+      "sadness": 0.0169,
+      "anger": 0.0017,
+      "fear": 0.002,
+      "joy": 0.0069,
+      "disgust": 0.0006,
+      "surprise": 0.0016,
+      "guilt": 0.0019,
+      "acceptance": 0.0029
+    }
+  },
+  "linguistic": {
+    "avg_first_person_singular_pct": 9.59,
+    "avg_past_tense_pct": 3.16,
+    "avg_present_tense_pct": 4.93,
+    "avg_question_ratio": 0.081
+  },
+  "topics": {
+    "num_topics": 9,
+    "top_topics": [
+      {
+        "Topic": 0,
+        "Name": "love, miss, loved, wish, remember",
+        "Count": 179
+      },
+      {
+        "Topic": 1,
+        "Name": "mom, im, dont, dad, lost",
+        "Count": 213
+      },
+      {
+        "Topic": 2,
+        "Name": "grief, lost, away, passed, feeling",
+        "Count": 738
+      },
+      {
+        "Topic": 3,
+        "Name": "friends, friend, grief, work, help",
+        "Count": 391
+      },
+      {
+        "Topic": 4,
+        "Name": "mum, tired, baby, work, loss",
+        "Count": 18
+      }
+    ]
+  }
+}

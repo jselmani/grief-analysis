@@ -1,0 +1,19 @@
+{
+  "overall_correlation": 0.7189,
+  "overall_pval": 0.0,
+  "risk_distribution": {
+    "low": 2318,
+    "moderate": 633,
+    "elevated": 52,
+    "high": 12
+  },
+  "dimension_correlations": {
+    "yearning_preoccupation": 0.5588,
+    "emotional_numbness": 0.6883,
+    "disbelief_denial": 0.75,
+    "identity_confusion": 0.4115,
+    "avoidance_withdrawal": 0.654,
+    "bitterness_anger": 0.6778,
+    "functional_impairment": 0.8229
+  }
+}

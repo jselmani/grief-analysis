@@ -1,0 +1,41 @@
+{
+  "cross_loss": {
+    "categories_compared": [
+      "Parent Loss",
+      "Partner Loss",
+      "Child/Pregnancy Loss",
+      "Sibling Loss",
+      "Friend Loss",
+      "Pet Loss"
+    ],
+    "posts_compared": 1239,
+    "highest_emotional_complexity": "Partner Loss",
+    "highest_inexpressibility": "Child/Pregnancy Loss",
+    "highest_identity_disruption": "Sibling Loss",
+    "highest_somatic": "Pet Loss"
+  },
+  "complicated_grief": {
+    "high_risk_posts": 446,
+    "high_risk_pct": 14.8,
+    "most_elevated_dimension": "emotional_numbness",
+    "dimension_scores": {
+      "yearning_preoccupation": 0.1514,
+      "emotional_numbness": 0.1652,
+      "disbelief_denial": 0.1183,
+      "identity_confusion": 0.0253,
+      "avoidance_withdrawal": 0.0584,
+      "bitterness_anger": 0.1211,
+      "functional_impairment": 0.0447
+    }
+  },
+  "trajectories": {
+    "repeat_authors": 65,
+    "mean_sentiment_change": 0.0344,
+    "pct_improved": 33.8,
+    "pct_declined": 46.2
+  },
+  "community": {
+    "length_engagement_corr": -0.115,
+    "length_engagement_pval": 2.73e-10
+  }
+}
